@@ -3,18 +3,10 @@
 venv/
 
 # Python cache
+venv/
+.venv/
 __pycache__/
-*.py[cod]
-
-# IDE settings
+*.pyc
 .vscode/
-
-# Environment variables
 .env
-
-# Operating system files
-.DS_Store
-Thumbs.db
-
-# Testing cache
-.pytest_cache/
+models/*.task
